@@ -30,13 +30,8 @@ int main(){
         switch(option){
             case 1:
                 clean();
-                if(filled == 1){
-                    enteringNumbers(array);
-                    filled = 1;
-                }
-                else{
-                    printf("Fill the array first...");
-                }
+                enteringNumbers(array);
+                filled = 1;
                 waitEnter();
                 break;
             case 2:
